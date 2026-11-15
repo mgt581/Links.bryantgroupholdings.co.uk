@@ -6,6 +6,8 @@
   <title>Bryant Group | Links</title>
   <meta name="description" content="Official links for Bryant Group Holdings and its businesses: Bryant Digital Solutions, Bryant Construction Group, Bryant &amp; Co Cleaning and Mr White Teeth Whitening. Websites, socials, Google reviews and contact." />
   <meta name="theme-color" content="#0b1220" />
+  <link rel="icon" type="image/png" href="assets/logos/bryant-group.png" />
+  <link rel="apple-touch-icon" href="assets/logos/bryant-group.png" />
   <link rel="canonical" href="https://bryantlinks.com/" />
   <meta property="og:title" content="Bryant Group | Links" />
   <meta property="og:description" content="Websites, socials, Google reviews and contact for every Bryant business." />
@@ -39,10 +41,9 @@
     /* Profile header */
     .profile { text-align: center; margin-bottom: 22px; }
     .logo {
-      width: 76px; height: 76px; margin: 0 auto 12px; border-radius: 22px;
-      background: linear-gradient(135deg, #2563eb, #0ea5e9);
-      display: grid; place-items: center; font-size: 34px; font-weight: 800;
-      box-shadow: 0 12px 36px rgba(37,99,235,0.35);
+      display: block; width: 84px; height: 84px; margin: 0 auto 12px; border-radius: 22px;
+      object-fit: cover; background: #0f2338; border: 1px solid var(--line);
+      box-shadow: 0 12px 36px rgba(37,99,235,0.3);
     }
     .profile h1 { margin: 0; font-size: 26px; letter-spacing: -0.01em; }
     .profile p { margin: 6px 0 0; color: var(--muted); font-size: 15px; }
@@ -72,7 +73,7 @@
 
     .biz { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px; margin-bottom: 12px; }
     .biz-head { display: flex; align-items: center; gap: 12px; margin-bottom: 12px; }
-    .biz-badge { width: 42px; height: 42px; border-radius: 12px; display: grid; place-items: center; font-weight: 800; flex-shrink: 0; }
+    .biz-badge { width: 48px; height: 48px; border-radius: 12px; object-fit: cover; background: #fff; flex-shrink: 0; border: 1px solid var(--line); }
     .biz h3 { margin: 0; font-size: 16px; }
     .biz small { display: block; color: var(--muted); font-size: 13px; }
 
@@ -133,7 +134,7 @@
 <body>
   <div class="wrap">
     <header class="profile">
-      <div class="logo" aria-hidden="true">B</div>
+      <img class="logo" src="assets/logos/bryant-group.png" alt="Bryant Group Holdings logo" width="76" height="76" />
       <h1>Bryant Group</h1>
       <p>Websites, cleaning, construction &amp; teeth whitening across Bournemouth, Poole &amp; Dorset</p>
       <div class="quick">
@@ -183,7 +184,7 @@
     <!-- Businesses -->
     <section id="digital">
       <div class="biz">
-        <div class="biz-head"><div class="biz-badge" style="background:#1d4ed8">BDS</div><div><h3>Bryant Digital Solutions</h3><small>Web design, SEO &amp; marketing</small></div></div>
+        <div class="biz-head"><img class="biz-badge" src="assets/logos/bds.png" alt="Bryant Digital Solutions logo" width="42" height="42" loading="lazy" /><div><h3>Bryant Digital Solutions</h3><small>Web design, SEO &amp; marketing</small></div></div>
         <a class="btn" href="https://bryantdigitalsolutions.co.uk" target="_blank" rel="noopener">Visit website</a>
         <div class="chips">
           <a class="chip" href="https://bryantdigitalsolutions.co.uk/audit.html" target="_blank" rel="noopener">🔍 Free website audit</a>
@@ -197,7 +198,7 @@
 
     <section id="construction">
       <div class="biz">
-        <div class="biz-head"><div class="biz-badge" style="background:#b45309">BC</div><div><h3>Bryant Construction Group</h3><small>Building, repairs &amp; maintenance</small></div></div>
+        <div class="biz-head"><img class="biz-badge" src="assets/logos/construction.png" alt="Bryant Construction Group logo" width="42" height="42" loading="lazy" /><div><h3>Bryant Construction Group</h3><small>Building, repairs &amp; maintenance</small></div></div>
         <a class="btn" href="https://bryantconstructiongroup.co.uk" target="_blank" rel="noopener">Visit website</a>
         <div class="chips">
           <a class="chip" href="https://wa.me/447843969254" target="_blank" rel="noopener">💬 Get a quote</a>
@@ -209,8 +210,8 @@
 
     <section id="cleaning">
       <div class="biz">
-        <div class="biz-head"><div class="biz-badge" style="background:#0e7490">B&amp;C</div><div><h3>Bryant &amp; Co Cleaning</h3><small>Domestic &amp; commercial cleaning</small></div></div>
-        <a class="btn" href="https://bryantandcocleaning.com" target="_blank" rel="noopener">Visit website</a>
+        <div class="biz-head"><img class="biz-badge" src="assets/logos/cleaning.png" alt="Bryant &amp; Co Cleaning logo" width="42" height="42" loading="lazy" /><div><h3>Bryant &amp; Co Cleaning</h3><small>Domestic &amp; commercial cleaning</small></div></div>
+        <a class="btn" href="https://bryantandcocleaning.co.uk" target="_blank" rel="noopener">Visit website</a>
         <div class="chips">
           <a class="chip" href="https://wa.me/447843969254" target="_blank" rel="noopener">💬 Book a clean</a>
           <a class="chip" href="mailto:alex@bryantgroupholdings.co.uk">✉️ Email</a>
@@ -223,7 +224,7 @@
 
     <section id="teeth">
       <div class="biz">
-        <div class="biz-head"><div class="biz-badge" style="background:#0284c7">MW</div><div><h3>Mr White Teeth Whitening</h3><small>Pain-free teeth whitening, Bournemouth</small></div></div>
+        <div class="biz-head"><img class="biz-badge" src="assets/logos/mr-white.png" alt="Mr White Teeth Whitening logo" width="42" height="42" loading="lazy" /><div><h3>Mr White Teeth Whitening</h3><small>Pain-free teeth whitening, Bournemouth</small></div></div>
         <a class="btn" href="https://teethwhiteningbournemouth.co.uk" target="_blank" rel="noopener">Visit website</a>
         <div class="chips">
           <a class="chip" href="https://wa.me/447843969254" target="_blank" rel="noopener">💬 Book</a>
@@ -238,14 +239,14 @@
     <section id="apps">
       <div class="sec-title"><h2>Apps we've built</h2></div>
       <div class="biz">
-        <div class="biz-head"><div class="biz-badge" style="background:#7c3aed">AI</div><div><h3>AI Photo Studio</h3><small>Remove and replace photo backgrounds</small></div></div>
+        <div class="biz-head"><img class="biz-badge" src="assets/logos/ai-photo-studio.png" alt="AI Photo Studio logo" width="42" height="42" loading="lazy" /><div><h3>AI Photo Studio</h3><small>Remove and replace photo backgrounds</small></div></div>
         <div class="chips" style="margin-top:0">
           <a class="chip" href="https://aiphotostudio.co.uk" target="_blank" rel="noopener">🌐 Web app</a>
           <a class="chip" href="https://play.google.com/store/apps/details?id=com.aiphotostudio.bgremover" target="_blank" rel="noopener">▶ Google Play</a>
         </div>
       </div>
       <div class="biz">
-        <div class="biz-head"><div class="biz-badge" style="background:#4f46e5">M</div><div><h3>MultiPost</h3><small>Create once, post everywhere</small></div></div>
+        <div class="biz-head"><img class="biz-badge" src="assets/logos/multipost.png" alt="MultiPost logo" width="42" height="42" loading="lazy" /><div><h3>MultiPost</h3><small>Create once, post everywhere</small></div></div>
         <div class="chips" style="margin-top:0">
           <a class="chip" href="https://multipostapp.co.uk" target="_blank" rel="noopener">🌐 Web app</a>
           <a class="chip" href="https://www.facebook.com/p/Multi-post-61596523107302/" target="_blank" rel="noopener">Facebook</a>
@@ -266,7 +267,7 @@
 
     <section id="group">
       <div class="biz">
-        <div class="biz-head"><div class="biz-badge" style="background:#334155">BG</div><div><h3>Bryant Group Holdings</h3><small>The company behind our brands</small></div></div>
+        <div class="biz-head"><img class="biz-badge" src="assets/logos/bryant-group.png" alt="Bryant Group Holdings logo" width="42" height="42" loading="lazy" /><div><h3>Bryant Group Holdings</h3><small>The company behind our brands</small></div></div>
         <a class="btn" href="https://bryantgroupholdings.co.uk" target="_blank" rel="noopener">Visit website</a>
         <div class="chips">
           <a class="chip" href="mailto:alex@bryantgroupholdings.co.uk">✉️ Email Alex</a>
